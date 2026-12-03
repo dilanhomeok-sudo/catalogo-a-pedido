@@ -16,12 +16,10 @@ button{cursor:pointer}
 .top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
 .top-in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
-.brand .mark{height:34px;width:auto}
-.brand .word{font-size:26px;font-weight:400;letter-spacing:-.3px;line-height:1}
-.brand .line-name{margin-left:6px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);font-size:14px}
+.brand .logo{height:30px;width:auto;flex:none;display:block}
+.brand .line-name{margin-left:6px;white-space:nowrap;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);font-size:14px}
 .foot-brand{margin-bottom:12px}
-.foot-brand .mark{height:30px}
-.foot-brand .word{font-size:22px}
+.foot-brand .logo{height:26px}
 .cart-btn{display:flex;align-items:center;gap:8px;background:var(--arcilla);color:var(--ink);border:0;border-radius:999px;padding:9px 14px;font-weight:500}
 .cart-btn i{font-style:normal;background:var(--ink);color:var(--bg);border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;padding:0 6px}
 
